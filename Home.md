@@ -1,6 +1,6 @@
 # Clothing-Pack for The Long Dark
 
-This mod adds new clothing items.
+This mod adds new [[clothing items|items]].
 
 ## Finding Clothing Items
 
